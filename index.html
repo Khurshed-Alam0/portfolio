@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -192,7 +192,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
       <a class="cvbtn" href="assets/Khurshed-Alam-CV.pdf" download="Khurshed-Alam-CV.pdf">⬇ CV</a>
-      <button class="theme" id="theme" aria-label="Toggle theme">◐</button>
+      <button class="theme" id="theme" aria-label="Switch to dark theme" title="Switch theme">☾</button>
     </div>
     <button class="theme menu" id="menu" aria-label="Menu">☰</button>
   </div>
@@ -489,8 +489,10 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
 <script>
 (function(){
   const root=document.documentElement;
-  try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t;}catch(e){}
-  document.getElementById('theme').onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
+  const tb=document.getElementById('theme');
+  const setTheme=n=>{root.dataset.theme=n;tb.textContent=n==='light'?'☾':'☀';tb.setAttribute('aria-label',n==='light'?'Switch to dark theme':'Switch to light theme')};
+  try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')setTheme(t);}catch(e){}
+  tb.onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';setTheme(n);try{localStorage.setItem('theme',n)}catch(e){}};
   const links=document.getElementById('links');
   document.getElementById('menu').onclick=()=>links.classList.toggle('open');
   links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
