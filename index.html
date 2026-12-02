@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khurshed Alam — Sr. SQA Engineer & QA Lead</title>
+<meta name="description" content="Khurshed Alam — Sr. SQA Engineer and QA lead with 6+ years in manual, API, automation, performance and security testing. Dhaka, Bangladesh.">
+<meta property="og:title" content="Khurshed Alam — Sr. SQA Engineer & QA Lead">
+<meta property="og:description" content="6+ years shipping reliable software through data-driven testing, automation and QA leadership.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2310b981'/><path d='M18 33l9 9 19-20' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0e14; --bg2:#0f141c; --card:#121925; --card2:#16202e; --line:#1f2a3a;
+  --text:#e6edf3; --muted:#93a1b4; --dim:#5f6f85;
+  --accent:#10b981; --accent2:#22d3ee; --warn:#f59e0b; --fail:#f43f5e;
+  --glow:rgba(16,185,129,.18); --shadow:0 10px 40px rgba(0,0,0,.35);
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+:root[data-theme="light"]{
+  --bg:#f7f9fb; --bg2:#eef2f6; --card:#ffffff; --card2:#f3f6f9; --line:#dde4ec;
+  --text:#0f1720; --muted:#4b5b6e; --dim:#7a8899;
+  --accent:#059669; --accent2:#0891b2; --glow:rgba(5,150,105,.12); --shadow:0 10px 30px rgba(15,23,32,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+/* bg grid */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--mono);font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
+.links{display:flex;gap:28px;align-items:center;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.theme{background:var(--card);border:1px solid var(--line);color:var(--text);width:36px;height:36px;border-radius:10px;cursor:pointer;display:grid;place-items:center}
+.menu{display:none}
+/* hero */
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--accent);background:var(--glow);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);padding:6px 12px;border-radius:999px;font-family:var(--mono)}
+.badge b{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 60%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
+h1{font-size:clamp(40px,6vw,66px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:22px 0 18px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:560px}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;transition:.2s}
+.btn.pri{background:var(--accent);color:#fff}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 8px 24px var(--glow)}
+.btn.sec{border:1px solid var(--line);background:var(--card)}
+.btn.sec:hover{border-color:var(--accent)}
+.socials{display:flex;gap:18px;margin-top:28px;color:var(--muted);font-size:14px}
+.socials a:hover{color:var(--accent)}
+/* terminal */
+.term{background:#0b1018;border:1px solid #1f2a3a;border-radius:16px;box-shadow:var(--shadow);overflow:hidden;font-family:var(--mono);font-size:13px;color:#cbd5e1}
+.term .bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid #1f2a3a;align-items:center}
+.term .bar span{width:11px;height:11px;border-radius:50%}
+.term .bar em{margin-left:auto;font-style:normal;color:#5f6f85;font-size:12px}
+.term pre{padding:18px 18px 22px;min-height:290px;white-space:pre-wrap;line-height:1.75}
+.ok{color:#10b981}.ko{color:#f43f5e}.sk{color:#f59e0b}.cy{color:#22d3ee}.dm{color:#5f6f85}
+.cursor{display:inline-block;width:8px;height:15px;background:#10b981;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.avatar{position:relative;margin:0 auto 22px;width:150px;height:150px}
+.avatar img,.avatar .mono-av{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--accent);box-shadow:0 0 0 6px var(--glow)}
+.mono-av{display:grid;place-items:center;font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.stat b{display:block;font-size:34px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:14px}
+/* sections */
+section{padding:80px 0}
+.kicker{font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;font-weight:800;margin-bottom:14px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:44px}
+/* about */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+.about p{color:var(--muted);margin-bottom:16px;font-size:16.5px}
+.about p strong{color:var(--text)}
+.pillars{display:grid;gap:12px}
+.pillar{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pillar .ic{flex:none;width:38px;height:38px;border-radius:10px;background:var(--glow);color:var(--accent);display:grid;place-items:center;font-size:18px}
+.pillar h4{font-size:15px;margin-bottom:2px}
+.pillar p{font-size:13.5px;color:var(--muted);margin:0}
+/* timeline */
+.tl{position:relative;padding-left:32px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+.job{position:relative;margin-bottom:28px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px;transition:.25s}
+.job:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));transform:translateX(4px)}
+.job::before{content:"";position:absolute;left:-32px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.job h3{font-size:19px}
+.job .when{font-family:var(--mono);font-size:13px;color:var(--accent);white-space:nowrap}
+.job .co{color:var(--muted);font-size:14.5px;margin-bottom:14px}
+.job .co a{color:var(--accent2)}
+.job ul{list-style:none;display:grid;gap:8px}
+.job li{position:relative;padding-left:24px;color:var(--muted);font-size:15px}
+.job li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+.job li b{color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:var(--muted)}
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;transition:.25s;position:relative;overflow:hidden}
+.proj::after{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));opacity:0;transition:.25s}
+.proj:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.proj:hover::after{opacity:1}
+.proj .type{font-family:var(--mono);font-size:12px;color:var(--accent2);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
+.proj h3{font-size:20px;margin-bottom:10px;letter-spacing:-.01em}
+.proj p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:auto 0 16px}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:20px;font-weight:800;color:var(--text)}
+.kpi span{font-size:12px;color:var(--dim)}
+.proj.wide{grid-column:span 2}
+.nda{font-size:13px;color:var(--dim);margin-top:18px;font-style:italic}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sk-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.sk-card h4{font-size:15px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.sk-card h4 span{color:var(--accent);font-family:var(--mono);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;padding:6px 11px;border-radius:9px;background:var(--card2);border:1px solid var(--line)}
+/* pipeline */
+.pipe{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding-bottom:6px}
+.step{flex:1;min-width:140px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;position:relative;margin-right:22px}
+.step:last-child{margin-right:0}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-19px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700}
+.step .n{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.step h5{font-size:14.5px;margin:4px 0}
+.step p{font-size:12.5px;color:var(--muted)}
+/* edu */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edu{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.edu h4{font-size:17px}
+.edu .co{color:var(--muted);font-size:14.5px}
+.edu .when{font-family:var(--mono);font-size:12.5px;color:var(--accent);margin-bottom:8px;display:block}
+.edu a{color:var(--accent2);font-size:14px}
+/* contact */
+.contact{text-align:center;background:radial-gradient(ellipse at top,var(--glow),transparent 70%),var(--card);border:1px solid var(--line);border-radius:24px;padding:64px 28px}
+.contact h2{margin-bottom:12px}
+.contact .sub{margin:0 auto 30px}
+.contact .cta{justify-content:center}
+footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-family:var(--mono)}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+/* responsive */
+@media (max-width:900px){
+  .hero,.about{grid-template-columns:1fr}
+  .hero{padding-top:56px;gap:40px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid,.skills,.two{grid-template-columns:1fr}
+  .proj.wide{grid-column:auto}
+  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:18px;gap:16px}
+  .links.open{display:flex}
+  .menu{display:grid}
+  .pipe{flex-direction:column}
+  .step{margin:0 0 22px}
+  .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-21px;transform:translateX(-50%)}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .kpis{grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .kpi{padding:10px 8px}.kpi b{font-size:17px}
+  section{padding:60px 0}
+  .job{padding:20px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><i>✓</i>Khurshed Alam</a>
+    <div class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button class="theme" id="theme" aria-label="Toggle theme">◐</button>
+    </div>
+    <button class="theme menu" id="menu" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<main id="top">
+<div class="wrap">
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <span class="badge"><b></b>Sr. SQA Engineer · QA Lead · Open to opportunities</span>
+      <h1>I break software<br><span class="grad">so users never do.</span></h1>
+      <p class="lead">I'm <strong>Khurshed Alam</strong>, a QA leader with <strong>6+ years</strong> of experience in manual, API, automation, performance and security testing. I turn vague requirements into testable specs and fragile releases into confident ones.</p>
+      <div class="cta">
+        <a class="btn pri" href="#work">View my work →</a>
+        <a class="btn sec" href="mailto:khurshed.alam.buet@gmail.com">✉ Get in touch</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/khurshed-alam-b18b3a82/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/khurshed-alam0" target="_blank" rel="noopener">GitHub ↗</a>
+        <span>📍 Dhaka, Bangladesh</span>
+      </div>
+    </div>
+    <div>
+      <div class="avatar">
+        <img src="assets/profile.jpg" alt="Khurshed Alam" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'mono-av',textContent:'KA'}))">
+      </div>
+      <div class="term" aria-label="Animated test run">
+        <div class="bar"><span style="background:#f43f5e"></span><span style="background:#f59e0b"></span><span style="background:#10b981"></span><em>release-gate.sh</em></div>
+        <pre id="term"></pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats rv">
+    <div class="stat"><b data-count="6" data-suffix="+">6+</b><span>Years in QA</span></div>
+    <div class="stat"><b data-count="1000" data-suffix="+">1000+</b><span>Test cases designed & run on a single platform</span></div>
+    <div class="stat"><b data-count="70" data-suffix="%">70%</b><span>Fewer production defects via API testing</span></div>
+    <div class="stat"><b data-count="50" data-suffix="%">50%</b><span>Faster regression cycles with automation</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <div class="kicker">// about</div>
+      <h2>Quality is a strategy, not a phase.</h2>
+      <p>I've worked on ERP, tax, e-governance, real-estate SaaS, ride-sharing and fintech products. In each one my job was the same: <strong>find the risk before customers do</strong>, and give the team evidence they can act on.</p>
+      <p>Today I lead QA and also wear the <strong>project and product hats</strong>. I analyse requirements, design test strategy, build automation, run security and readiness audits, and own the <strong>go / no-go gate</strong> before release.</p>
+      <p>I also use <strong>AI-assisted testing</strong> in my daily work. LLM agents help me turn Jira stories into requirement gaps, test cases, code-level checks and well-written bug reports, while a human keeps the final say.</p>
+    </div>
+    <div class="pillars rv">
+      <div class="pillar"><div class="ic">◎</div><div><h4>Requirement analysis</h4><p>Find gaps and testability issues before a line of code is written.</p></div></div>
+      <div class="pillar"><div class="ic">⚙</div><div><h4>Automation & API</h4><p>Playwright, Selenium, REST Assured, Postman/Newman: suites that run every release.</p></div></div>
+      <div class="pillar"><div class="ic">⛨</div><div><h4>Security & performance</h4><p>OWASP Top 10, Burp Suite, JMeter and Locust load and stress testing.</p></div></div>
+      <div class="pillar"><div class="ic">◆</div><div><h4>Leadership</h4><p>Lead a QA team, mentor juniors, interview senior QAs and sign off releases.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="kicker">// experience</div>
+    <h2>Where I've shipped quality</h2>
+    <p class="sub">Five companies, one constant: measurable impact on release quality.</p>
+    <div class="tl">
+      <article class="job rv">
+        <header><h3>Sr. SQA Engineer</h3><span class="when">Oct 2026 — Present</span></header>
+        <div class="co">Exabyting · Dhaka · <a href="https://exabyting.com/" target="_blank" rel="noopener">exabyting.com</a></div>
+        <ul>
+          <li>Lead a QA team in a combined <b>project, product and QA lead</b> role, owning quality from requirement to release.</li>
+          <li>Own end-to-end QA for a <b>fintech survey & analytics platform</b>: a master suite of <b>1,000+ test cases</b>, plus API and UI automation and a QA report for every release.</li>
+          <li>Independently verified a <b>132-finding pre-deployment security audit</b> against the codebase, then ran the <b>go / no-go release gate</b>.</li>
+          <li>Filed and tracked <b>118 defects</b> in a consistent, reproducible house style, with regression cases for every fix.</li>
+          <li>PM and QA lead on an <b>Approval Management System</b>: a 148-feature scope, the Jira epics and stories, and a phased product roadmap.</li>
+          <li>Brought <b>AI-assisted QA</b> (Claude Code with Jira automation) into daily work.</li>
+        </ul>
+        <div class="tags"><span class="tag">Fintech</span><span class="tag">Playwright</span><span class="tag">REST Assured</span><span class="tag">Security audit</span><span class="tag">Jira</span><span class="tag">AI-assisted QA</span></div>
+      </article>
+      <article class="job rv">
+        <header><h3>Lead QA Engineer</h3><span class="when">Sep 2025 — Sep 2026</span></header>
+        <div class="co">TechnoNext · Dhaka · <a href="https://technonext.com/" target="_blank" rel="noopener">technonext.com</a></div>
+        <ul>
+          <li>Lead the QA team and work across functions on quality standards, risk assessment and strategic recommendations for the whole SDLC.</li>
+          <li>Reviewed requirement specifications for gaps and testability issues, <b>improving overall product quality by 80%</b>.</li>
+          <li>Executed functional and manual test suites for a high-traffic ride-sharing app with <b>95%+ test coverage</b>.</li>
+          <li>End-to-end API testing in Postman <b>cut production defects by 70%</b>.</li>
+          <li>Built and maintained automated test scripts, making <b>regression cycles 50% faster</b>.</li>
+          <li>Load and performance testing with Locust <b>improved stability under peak load by 60%</b>.</li>
+          <li>Gave QA sign-off at sprint planning and release, <b>cutting release delays by 30%</b>.</li>
+        </ul>
+        <div class="tags"><span class="tag">RideShare</span><span class="tag">Postman</span><span class="tag">Locust</span><span class="tag">QA Leadership</span></div>
+      </article>
+      <article class="job rv">
+        <header><h3>Sr. Software QA Engineer</h3><span class="when">Jul 2023 — Sep 2025</span></header>
+        <div class="co">APEX DMIT Ltd. (Dallas, TX, US) · Banani HQ, Dhaka · <a href="https://www.apexdmit.com" target="_blank" rel="noopener">apexdmit.com</a></div>
+        <ul>
+          <li>Led QA for <b>PropSoft.ai</b>, building the testing framework <b>from scratch</b> and supporting delivery of <b>50,000+ completed projects</b>.</li>
+          <li>Functional, UI and regression testing, plus <b>Selenium</b> automation after every deployment.</li>
+          <li>Performance testing (load, stress and scalability) across product modules.</li>
+          <li>API testing with Postman; test plans written from system specifications.</li>
+          <li>Reported, tracked and verified defects in JIRA and Redmine, and documented business requirements.</li>
+        </ul>
+        <div class="tags"><span class="tag">PropSoft.ai</span><span class="tag">APEX CRM</span><span class="tag">GrowthSoft.ai</span><span class="tag">Kazi Resort</span><span class="tag">EO Bangladesh</span><span class="tag">ABF Org</span></div>
+      </article>
+      <article class="job rv">
+        <header><h3>SQA Engineer</h3><span class="when">Feb 2022 — Jun 2023</span></header>
+        <div class="co">Mysoft Heaven (BD) Ltd. · <a href="https://mysoftheaven.com/" target="_blank" rel="noopener">mysoftheaven.com</a></div>
+        <ul>
+          <li>Owned overall product quality for government and enterprise systems.</li>
+          <li>Wrote clear, concise test cases and ran them across test environments.</li>
+          <li>Load, stress and scalability testing; API testing with Postman.</li>
+          <li>Wrote and ran SQL queries against test databases to validate data.</li>
+        </ul>
+        <div class="tags"><span class="tag">LD-Tax</span><span class="tag">Parliament E-Book</span><span class="tag">LSG</span><span class="tag">NILG-ERP</span><span class="tag">DBID</span><span class="tag">Vumiseba</span></div>
+      </article>
+      <article class="job rv">
+        <header><h3>Jr. QA Engineer</h3><span class="when">Mar 2020 — Jan 2022</span></header>
+        <div class="co">SunburstHost · <a href="https://sunbursthost.com/" target="_blank" rel="noopener">sunbursthost.com</a></div>
+        <ul>
+          <li>Wrote test scenarios and test cases from requirements.</li>
+          <li>Ran smoke, functional, retesting and regression cycles.</li>
+          <li>Retested defect fixes on every release build.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="kicker">// selected work</div>
+    <h2>Case studies</h2>
+    <p class="sub">Recent work at enterprise and fintech scale. Client names are left out under NDA; the numbers are real.</p>
+    <div class="grid">
+      <article class="proj wide rv">
+        <div class="type">Fintech · Release readiness</div>
+        <h3>Survey platform for a national mobile-financial-services provider</h3>
+        <p>Owned end-to-end QA for a bilingual (Bangla/English) survey and analytics platform: test strategy, a frontend and backend master suite, API automation, a pre-deployment security audit and the final release gate. I recommended a <b>NO-GO</b> backed by evidence. I independently verified all critical findings in code, then filed them as actionable tickets with steps, expected and actual results.</p>
+        <div class="kpis">
+          <div class="kpi"><b>1,000+</b><span>test cases in master suite</span></div>
+          <div class="kpi"><b>118</b><span>defects filed & tracked</span></div>
+          <div class="kpi"><b>132</b><span>audit findings triaged</span></div>
+        </div>
+        <div class="tags"><span class="tag">Test strategy</span><span class="tag">Security audit</span><span class="tag">Go/No-Go</span><span class="tag">Jira</span><span class="tag">Code review</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">API automation</div>
+        <h3>365-case API suite in Postman → Java</h3>
+        <p>Designed a 365-case API test catalogue across 16 categories, then automated it twice: as a chained Postman/Newman runner with self-cleaning fixtures, and as a <b>REST Assured + TestNG + Maven</b> suite with token self-healing and a release smoke pack.</p>
+        <div class="kpis">
+          <div class="kpi"><b>365</b><span>API cases</span></div>
+          <div class="kpi"><b>58</b><span>chained requests</span></div>
+          <div class="kpi"><b>9/9</b><span>smoke green</span></div>
+        </div>
+        <div class="tags"><span class="tag">REST Assured</span><span class="tag">TestNG</span><span class="tag">Postman</span><span class="tag">Newman</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">UI automation</div>
+        <h3>Playwright harness driven by Excel test cases</h3>
+        <p>Built a Python + Playwright harness that reads test cases straight from the team's workbook, runs them per module under SSO, and writes Pass / Fail / Blocked verdicts back with dashboards. It covered more than 740 UI cases, and a post-deploy smoke pack cleans up its own data.</p>
+        <div class="kpis">
+          <div class="kpi"><b>740+</b><span>UI cases automated</span></div>
+          <div class="kpi"><b>16</b><span>modules</span></div>
+          <div class="kpi"><b>25</b><span>case smoke pack</span></div>
+        </div>
+        <div class="tags"><span class="tag">Playwright</span><span class="tag">Python</span><span class="tag">openpyxl</span><span class="tag">SSO</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">Data & logic validation</div>
+        <h3>Synthetic participant simulation</h3>
+        <p>Simulated 200 respondent sessions with weighted personas through a survey with branching logic. The run produced a full gate map and exposed <b>dead questions</b>, a label-vs-code logic bug, and a backend that trusted client-sent timing data.</p>
+        <div class="kpis">
+          <div class="kpi"><b>200</b><span>sessions simulated</span></div>
+          <div class="kpi"><b>25</b><span>questions mapped</span></div>
+          <div class="kpi"><b>3</b><span>hidden logic bugs</span></div>
+        </div>
+        <div class="tags"><span class="tag">Funnel analysis</span><span class="tag">Test data</span><span class="tag">Python</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">Analytics accuracy</div>
+        <h3>Report-calculation coverage</h3>
+        <p>Turned a reporting reference guide into 166 figure-level checks covering overview, funnel, per-question, cross-tab and export reports. Each one was verified against code and a live fixture. Two real counting defects were found and traced to exact source lines.</p>
+        <div class="kpis">
+          <div class="kpi"><b>166</b><span>calc checks</span></div>
+          <div class="kpi"><b>164</b><span>passed</span></div>
+          <div class="kpi"><b>2</b><span>defects pinned</span></div>
+        </div>
+        <div class="tags"><span class="tag">Data validation</span><span class="tag">SQL</span><span class="tag">Reporting</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">Product & QA lead</div>
+        <h3>Approval Management System</h3>
+        <p>PM and QA lead on an enterprise approval-workflow product. I wrote the requirements analysis and a 148-feature scope, then structured the Jira backlog into epics and stories. I also produced the gap analysis and phased roadmap to turn a single-client build into a configurable platform for telco and enterprise buyers.</p>
+        <div class="kpis">
+          <div class="kpi"><b>148</b><span>features scoped</span></div>
+          <div class="kpi"><b>14</b><span>modules</span></div>
+          <div class="kpi"><b>P0–P7</b><span>phased plan</span></div>
+        </div>
+        <div class="tags"><span class="tag">Product</span><span class="tag">Jira</span><span class="tag">Workflow engine</span><span class="tag">RBAC</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">AI-assisted QA</div>
+        <h3>AI-assisted QA pipeline</h3>
+        <p>Runs QA with LLM agents (Claude Code) inside a human-in-the-loop flow: requirements pulled from Jira, gap analysis, positive, negative, edge and ambiguous test cases, static code checks against those cases, and bugs filed back into Jira in a consistent house style.</p>
+        <div class="kpis">
+          <div class="kpi"><b>6</b><span>stage pipeline</span></div>
+          <div class="kpi"><b>100%</b><span>verdict traceability</span></div>
+          <div class="kpi"><b>0</b><span>manual formatting</span></div>
+        </div>
+        <div class="tags"><span class="tag">Claude Code</span><span class="tag">Jira API</span><span class="tag">MCP</span></div>
+      </article>
+    </div>
+    <p class="nda">* Projects are described without client identifiers. More detail is available on request.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="padding-top:20px">
+  <div class="wrap">
+    <div class="kicker">// how I work</div>
+    <h2>From story to signed-off release</h2>
+    <p class="sub">A repeatable loop that keeps quality visible to everyone, from developers to the PM.</p>
+    <div class="pipe rv">
+      <div class="step"><div class="n">01</div><h5>Requirements</h5><p>Read stories, specs and comments; log the ambiguities.</p></div>
+      <div class="step"><div class="n">02</div><h5>Gap analysis</h5><p>Find testability gaps and risks before development starts.</p></div>
+      <div class="step"><div class="n">03</div><h5>Test design</h5><p>Positive, negative and edge cases, plus BVA and decision tables.</p></div>
+      <div class="step"><div class="n">04</div><h5>Execute & automate</h5><p>Manual, API, UI, performance and security testing.</p></div>
+      <div class="step"><div class="n">05</div><h5>Report & file</h5><p>Reproducible bugs, a severity triage, a QA report.</p></div>
+      <div class="step"><div class="n">06</div><h5>Release gate</h5><p>A go / no-go decision backed by evidence.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker">// toolbox</div>
+    <h2>Skills & tools</h2>
+    <p class="sub">The right tool for the risk at hand.</p>
+    <div class="skills">
+      <div class="sk-card rv"><h4><span>01</span>Testing</h4><div class="chips"><span class="chip">Requirement analysis</span><span class="chip">Test design</span><span class="chip">Functional</span><span class="chip">Non-functional</span><span class="chip">Regression</span><span class="chip">Smoke</span><span class="chip">UAT support</span><span class="chip">BVA / EP</span></div></div>
+      <div class="sk-card rv"><h4><span>02</span>Automation</h4><div class="chips"><span class="chip">Selenium WebDriver</span><span class="chip">Playwright</span><span class="chip">REST Assured</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">Page Object Model</span></div></div>
+      <div class="sk-card rv"><h4><span>03</span>API</h4><div class="chips"><span class="chip">Postman</span><span class="chip">Newman</span><span class="chip">REST</span><span class="chip">Contract checks</span><span class="chip">Auth / SSO flows</span></div></div>
+      <div class="sk-card rv"><h4><span>04</span>Performance</h4><div class="chips"><span class="chip">JMeter</span><span class="chip">Locust</span><span class="chip">Load</span><span class="chip">Stress</span><span class="chip">Scalability</span></div></div>
+      <div class="sk-card rv"><h4><span>05</span>Security</h4><div class="chips"><span class="chip">OWASP Top 10</span><span class="chip">Burp Suite</span><span class="chip">Kali Linux</span><span class="chip">Readiness audits</span></div></div>
+      <div class="sk-card rv"><h4><span>06</span>Languages & data</h4><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Git</span></div></div>
+      <div class="sk-card rv"><h4><span>07</span>Management</h4><div class="chips"><span class="chip">JIRA</span><span class="chip">Redmine</span><span class="chip">Agile / Scrum</span><span class="chip">Release sign-off</span><span class="chip">XMind</span></div></div>
+      <div class="sk-card rv"><h4><span>08</span>AI in QA</h4><div class="chips"><span class="chip">Claude Code</span><span class="chip">LLM agents</span><span class="chip">MCP / Jira automation</span></div></div>
+      <div class="sk-card rv"><h4><span>09</span>Dev tools</h4><div class="chips"><span class="chip">IntelliJ IDEA</span><span class="chip">Eclipse</span><span class="chip">Chrome DevTools</span><span class="chip">VMs</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEACHING + EDU -->
+<section id="education">
+  <div class="wrap">
+    <div class="kicker">// learning & giving back</div>
+    <h2>Education, certification & mentoring</h2>
+    <p class="sub">Always learning, and always teaching what I've learned.</p>
+    <div class="two">
+      <div class="edu rv"><span class="when">Ongoing</span><h4>MSc in Computer Science & Engineering</h4><div class="co">Bangladesh University of Engineering and Technology (BUET)</div></div>
+      <div class="edu rv"><span class="when">Graduated</span><h4>BSc in Computer Science & Engineering</h4><div class="co">United International University (UIU)</div><p class="co" style="margin-top:8px">Thesis: <em>Home Tele-Health System</em> · <a href="http://dspace.uiu.ac.bd/handle/52243/172" target="_blank" rel="noopener">Read ↗</a></p></div>
+      <div class="edu rv"><span class="when">Certification</span><h4>SQA and Cyber Security</h4><div class="co">Professional certification in software quality assurance and security testing.</div></div>
+      <div class="edu rv"><span class="when">Mentoring</span><h4>25-class SQA course & senior QA hiring</h4><div class="co">Designed a full SQA curriculum, from SDLC/STLC and black-box techniques through API, SQL, automation, CI/CD and performance to mock interviews. I also run senior QA technical interviews.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="kicker">// contact</div>
+      <h2>Let's ship something reliable.</h2>
+      <p class="sub">Looking for a QA lead who can own quality end to end? I'd be glad to talk.</p>
+      <div class="cta">
+        <a class="btn pri" href="mailto:khurshed.alam.buet@gmail.com">✉ khurshed.alam.buet@gmail.com</a>
+        <a class="btn sec" href="https://www.linkedin.com/in/khurshed-alam-b18b3a82/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn sec" href="https://github.com/khurshed-alam0" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Khurshed Alam · all tests passing <span class="ok">✓</span></footer>
+
+<script>
+(function(){
+  const root=document.documentElement;
+  try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t;}catch(e){}
+  document.getElementById('theme').onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
+  const links=document.getElementById('links');
+  document.getElementById('menu').onclick=()=>links.classList.toggle('open');
+  links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // reveal + counters
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+    e.target.querySelectorAll('[data-count]').forEach(el=>{const end=+el.dataset.count,s=el.dataset.suffix||'';let t0=null;
+      const f=ts=>{t0=t0||ts;const p=Math.min((ts-t0)/1200,1),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString()+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+    io.unobserve(e.target)}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // terminal
+  const lines=[
+    ['<span class="cy">$</span> ./release-gate.sh --env staging',300],
+    ['<span class="dm">› loading 1,023 test cases…</span>',400],
+    ['<span class="ok">✓</span> requirements reviewed      <span class="dm">gaps: 14 → 0</span>',260],
+    ['<span class="ok">✓</span> api suite (365)            <span class="dm">rest-assured</span>',260],
+    ['<span class="ok">✓</span> ui regression              <span class="dm">playwright</span>',260],
+    ['<span class="ok">✓</span> load test p95 &lt; 800ms      <span class="dm">locust</span>',260],
+    ['<span class="ok">✓</span> owasp top-10 checks        <span class="dm">burp</span>',260],
+    ['<span class="sk">!</span> 2 defects filed → jira     <span class="dm">triaged</span>',260],
+    ['',200],
+    ['<span class="ok">RELEASE GATE: GO ✓</span>  <span class="dm">signed-off by QA lead</span>',0]
+  ];
+  const el=document.getElementById('term');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){el.innerHTML=lines.map(l=>l[0]).join('\n');return}
+  let i=0,html='';
+  (function next(){if(i>=lines.length){el.innerHTML=html+'\n<span class="cursor"></span>';return}
+    html+=(i?'\n':'')+lines[i][0];el.innerHTML=html+'<span class="cursor"></span>';setTimeout(next,lines[i++][1]||0)})();
+})();
+</script>
+</body>
+</html>
