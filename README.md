@@ -1,6 +1,6 @@
 # Khurshed Alam — Portfolio
 
-Personal portfolio of Khurshed Alam, Lead QA Engineer (6+ years).
+Personal portfolio of Khurshed Alam, Sr. SQA Engineer & QA Lead (7+ years).
 
 Static single page (`index.html`, no build step), hosted on GitHub Pages.
 
