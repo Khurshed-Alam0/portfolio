@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.setAttribute('data-theme',t)})();</script>
 <title>Khurshed Alam — Sr. SQA Engineer & QA Lead</title>
 <meta name="description" content="Khurshed Alam — Sr. SQA Engineer and QA lead with 7+ years in manual, API, automation, performance and security testing. Dhaka, Bangladesh.">
 <meta property="og:title" content="Khurshed Alam — Sr. SQA Engineer & QA Lead">
@@ -192,7 +194,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
       <a class="cvbtn" href="assets/Khurshed-Alam-CV.pdf" download="Khurshed-Alam-CV.pdf">⬇ CV</a>
-      <button class="theme" id="theme" aria-label="Switch to dark theme" title="Switch theme">☾</button>
+      <button class="theme" id="theme" aria-label="Switch to light theme" title="Switch theme">☀</button>
     </div>
     <button class="theme menu" id="menu" aria-label="Menu">☰</button>
   </div>
@@ -491,7 +493,10 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
   const root=document.documentElement;
   const tb=document.getElementById('theme');
   const setTheme=n=>{root.dataset.theme=n;tb.textContent=n==='light'?'☾':'☀';tb.setAttribute('aria-label',n==='light'?'Switch to dark theme':'Switch to light theme')};
-  try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')setTheme(t);}catch(e){}
+  setTheme(root.dataset.theme==='light'?'light':'dark');
+  const saved=()=>{try{return localStorage.getItem('theme')}catch(e){return null}};
+  const mq=window.matchMedia&&matchMedia('(prefers-color-scheme: light)');
+  if(mq&&mq.addEventListener)mq.addEventListener('change',e=>{if(!saved())setTheme(e.matches?'light':'dark')});
   tb.onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';setTheme(n);try{localStorage.setItem('theme',n)}catch(e){}};
   const links=document.getElementById('links');
   document.getElementById('menu').onclick=()=>links.classList.toggle('open');
