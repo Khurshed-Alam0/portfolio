@@ -323,7 +323,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
           <li>Load, stress and scalability testing; API testing with Postman.</li>
           <li>Wrote and ran SQL queries against test databases to validate data.</li>
         </ul>
-        <div class="tags"><span class="tag">LD-Tax</span><span class="tag">Parliament E-Book</span><span class="tag">LSG</span><span class="tag">NILG-ERP</span><span class="tag">DBID</span><span class="tag">Vumiseba</span></div>
+        <div class="tags"><span class="tag">LD-Tax</span><span class="tag">Land.gov.bd</span><span class="tag">Parliament E-Book</span><span class="tag">LSG</span><span class="tag">NILG-ERP</span><span class="tag">DBID</span><span class="tag">Vumiseba</span></div>
       </article>
       <article class="job rv">
         <header><h3>Jr. QA Engineer</h3><span class="when">Mar 2020 — Jan 2022</span></header>
@@ -343,9 +343,27 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
   <div class="wrap">
     <div class="kicker">// products I've tested</div>
     <h2>Products I've tested</h2>
-    <p class="sub">Production systems where I owned QA, from ride-hailing and food delivery to national e-government used by 10 crore+ citizens.</p>
+    <p class="sub">Systems where I owned QA, from fintech, ride-hailing and food delivery to national e-government used by 10 crore+ citizens.</p>
     <div class="grid projs">
       <article class="proj wide rv">
+        <div class="type">Fintech · Survey & analytics</div>
+        <h3>bKash Survey</h3>
+        <div class="pctx">A bilingual (Bangla/English) survey and analytics platform for bKash · Sr. SQA Engineer at Exabyting</div>
+        <div class="pmeta"><span>1,000+ test cases</span><span>365 API cases</span><span>740+ automated UI cases</span><span>118 defects filed</span></div>
+        <p><b class="wit">Architecture</b>A React + TypeScript web app behind nginx, with Spring Boot (Java 25) services. MySQL and ScyllaDB (NoSQL) hold the data, Redis caches, RabbitMQ handles messaging and MinIO stores files. Sign-in uses Microsoft Entra ID SSO with JWT, monitoring uses Prometheus, and everything runs in Docker.</p>
+        <p><b class="wit">What I tested</b>I owned end-to-end QA: the test strategy and a 1,000+ case master suite. I built a 365-case API suite in Postman/Newman and REST Assured, and a Playwright harness that runs 740+ UI cases. I also checked survey logic and report calculations, ran a 200-session response simulation, tested SSO and roles, and verified a 132-finding security audit that ended in an evidence-based go / no-go decision.</p>
+        <div class="tags"><span class="tag">Java 25</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Chakra UI</span><span class="tag">MySQL</span><span class="tag">ScyllaDB</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">MinIO</span><span class="tag">Microsoft SSO</span><span class="tag">JWT</span><span class="tag">Docker</span><span class="tag">nginx</span><span class="tag">Prometheus</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">Fintech · Workflow automation</div>
+        <h3>bKash AMS</h3>
+        <div class="pctx">An Approval Management System with a no-code workflow builder, for bKash · PM & QA Lead at Exabyting</div>
+        <div class="pmeta"><span>148-feature scope</span><span>No-code flow builder</span><span>In development</span></div>
+        <p><b class="wit">Architecture</b>A React 19 + TypeScript web app with a drag-and-drop flow builder (React Flow), and a Spring Boot (Java 25) backend. MySQL and Cassandra hold the data, with Redis, RabbitMQ and MinIO for caching, messaging and files. Sign-in uses Microsoft Entra ID SSO, and everything runs in Docker.</p>
+        <p><b class="wit">What I tested</b>Requirement and gap analysis across the 148-feature scope, written up as Jira epics and stories. Testing of approval routing in the flow builder (conditions, parallel steps, SLAs and delegation), role-based access and Microsoft SSO login, plus a code-level security review of the development build.</p>
+        <div class="tags"><span class="tag">Java 25</span><span class="tag">Spring Boot</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Tailwind</span><span class="tag">shadcn/ui</span><span class="tag">React Flow</span><span class="tag">TanStack Query</span><span class="tag">MySQL</span><span class="tag">Cassandra</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">MinIO</span><span class="tag">Microsoft SSO</span><span class="tag">Docker</span></div>
+      </article>
+      <article class="proj rv">
         <div class="type">Mobility · Ride-hailing</div>
         <h3>RideShare</h3>
         <div class="pctx">A ride-hailing platform, similar to Uber, Pathao and Grab · Lead QA at Foodi</div>
@@ -372,7 +390,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
       <article class="proj rv">
         <div class="type">E-government</div>
         <h3>Land.gov.bd</h3>
-        <div class="pctx">Ministry of Land, Government of Bangladesh</div>
+        <div class="pctx">Ministry of Land, Government of Bangladesh · Mysoft Heaven</div>
         <div class="pmeta"><span>10 crore+ citizens</span><span>National scale</span></div>
         <p><b class="wit">What I tested</b>I tested functionality and data integrity across citizen land services, with SQL checks that records were accurate, role and access testing, and load and stress testing for nationwide traffic.</p>
         <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">React</span></div>
