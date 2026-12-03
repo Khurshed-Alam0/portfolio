@@ -38,6 +38,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:linea
 /* nav */
 nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.navr{display:flex;align-items:center;gap:28px}
 .logo{font-family:var(--mono);font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}
 .logo i{width:28px;height:28px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
 .links{display:flex;gap:28px;align-items:center;font-size:14px;color:var(--muted)}
@@ -168,6 +169,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
   .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:18px;gap:16px}
   .links.open{display:flex}
   .menu{display:grid}
+  .navr{gap:10px}
   .pipe{flex-direction:column}
   .step{margin:0 0 22px}
   .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-21px;transform:translateX(-50%)}
@@ -187,6 +189,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
 <nav>
   <div class="wrap">
     <a href="#top" class="logo"><i>✓</i>Khurshed Alam</a>
+    <div class="navr">
     <div class="links" id="links">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -194,9 +197,10 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
       <a class="cvbtn" href="assets/Khurshed-Alam-CV.pdf" download="Khurshed-Alam-CV.pdf">⬇ CV</a>
-      <button class="theme" id="theme" aria-label="Switch to light theme" title="Switch theme">☀</button>
     </div>
+    <button class="theme" id="theme" aria-label="Switch to light theme" title="Switch theme">☀</button>
     <button class="theme menu" id="menu" aria-label="Menu">☰</button>
+    </div>
   </div>
 </nav>
 
