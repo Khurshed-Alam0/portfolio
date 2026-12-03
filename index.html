@@ -126,6 +126,12 @@ h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;font-weight:800;margin-b
 .kpi b{display:block;font-size:20px;font-weight:800;color:var(--text)}
 .kpi span{font-size:12px;color:var(--dim)}
 .proj.wide{grid-column:span 2}
+.pctx{font-size:14px;color:var(--muted);margin:-4px 0 14px}
+.pctx a{color:var(--accent2);white-space:nowrap}
+.pmeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pmeta span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
+.wit{display:block;font-family:var(--mono);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text);margin-bottom:6px}
+.projs .tags{margin-top:auto}
 .nda{font-size:13px;color:var(--dim);margin-top:18px;font-style:italic}
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -193,6 +199,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
     <div class="links" id="links">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -326,6 +333,57 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
           <li>Ran smoke, functional, retesting and regression cycles.</li>
           <li>Retested defect fixes on every release build.</li>
         </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">// products I've tested</div>
+    <h2>Products I've tested</h2>
+    <p class="sub">Production systems where I owned QA, from ride-hailing and food delivery to national e-government used by 10 crore+ citizens.</p>
+    <div class="grid projs">
+      <article class="proj wide rv">
+        <div class="type">Mobility · Ride-hailing</div>
+        <h3>RideShare</h3>
+        <div class="pctx">A ride-hailing platform, similar to Uber, Pathao and Grab · Lead QA at Foodi</div>
+        <div class="pmeta"><span>33 microservices</span><span>Android · iOS · Web</span><span>1,000+ test-case suite</span><span>95%+ coverage</span></div>
+        <p><b class="wit">What I tested</b>I ran a 1,000+ case suite across the rider, driver and admin apps. It covered booking and fare calculation, live location and maps, trip-to-payment flows through bKash and EBL, and API tests across the microservices with Postman. Locust load tests checked stability at peak demand.</p>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">Kafka</span><span class="tag">Redis</span><span class="tag">Microservices</span><span class="tag">AWS</span><span class="tag">Google Maps</span><span class="tag">Technomap</span><span class="tag">Kotlin (Android)</span><span class="tag">Swift (iOS)</span><span class="tag">React (web)</span><span class="tag">bKash</span><span class="tag">EBL</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">Food delivery</div>
+        <h3>Foodi</h3>
+        <div class="pctx">A food-delivery platform, similar to foodpanda · Lead QA · <a href="https://foodibd.com/" target="_blank" rel="noopener">foodibd.com ↗</a></div>
+        <div class="pmeta"><span>Android · iOS · Web</span><span>3 payment gateways</span></div>
+        <p><b class="wit">What I tested</b>I tested the end-to-end order flow from menu and cart to checkout and delivery tracking, across the customer, restaurant and rider apps. That included payments through bKash, EBL and SSLCommerz, refunds and failed payments, Postman API tests and peak-hour load tests.</p>
+        <div class="tags"><span class="tag">Go</span><span class="tag">Java</span><span class="tag">RabbitMQ</span><span class="tag">Redis</span><span class="tag">Microservices</span><span class="tag">PostgreSQL</span><span class="tag">NoSQL</span><span class="tag">AWS</span><span class="tag">Kotlin (Android)</span><span class="tag">Swift (iOS)</span><span class="tag">React (web)</span><span class="tag">bKash</span><span class="tag">EBL</span><span class="tag">SSLCommerz</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">Property-tech SaaS</div>
+        <h3>PropSoft.ai</h3>
+        <div class="pctx">Property management software, similar to CompanyCam · QA Lead at APEX DMIT · <a href="https://www.propsoft.ai/" target="_blank" rel="noopener">propsoft.ai ↗</a></div>
+        <div class="pmeta"><span>50,000+ projects delivered</span><span>Web + mobile app</span></div>
+        <p><b class="wit">What I tested</b>I built the QA framework from scratch: functional, UI and regression testing, Selenium automation after every deployment, Postman API tests, and load and stress testing as usage grew.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">React</span><span class="tag">MySQL</span><span class="tag">AWS</span><span class="tag">Selenium</span><span class="tag">Postman</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">E-government</div>
+        <h3>Land.gov.bd</h3>
+        <div class="pctx">Ministry of Land, Government of Bangladesh</div>
+        <div class="pmeta"><span>10 crore+ citizens</span><span>National scale</span></div>
+        <p><b class="wit">What I tested</b>I tested functionality and data integrity across citizen land services, with SQL checks that records were accurate, role and access testing, and load and stress testing for nationwide traffic.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">React</span></div>
+      </article>
+      <article class="proj rv">
+        <div class="type">E-government · Tax</div>
+        <h3>LD-Tax</h3>
+        <div class="pctx">A national land development tax system, Government of Bangladesh · Mysoft Heaven · <a href="https://ldtax.gov.bd/" target="_blank" rel="noopener">ldtax.gov.bd ↗</a></div>
+        <div class="pmeta"><span>10 crore+ citizens</span><span>Online tax payment</span></div>
+        <p><b class="wit">What I tested</b>I tested tax calculation and payment flows, ran Postman API tests and SQL validation of tax records, and did load, stress and scalability testing for peak collection periods.</p>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Postman</span></div>
       </article>
     </div>
   </div>
