@@ -349,19 +349,19 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
         <div class="type">Fintech · Survey & analytics</div>
         <h3>bKash Survey</h3>
         <div class="pctx">A bilingual (Bangla/English) survey and analytics platform for bKash · Sr. SQA Engineer at Exabyting</div>
-        <div class="pmeta"><span>1,000+ test cases</span><span>365 API cases</span><span>740+ automated UI cases</span><span>118 defects filed</span></div>
-        <p><b class="wit">Architecture</b>A React + TypeScript web app behind nginx, with Spring Boot (Java 25) services. MySQL and ScyllaDB (NoSQL) hold the data, Redis caches, RabbitMQ handles messaging and MinIO stores files. Sign-in uses Microsoft Entra ID SSO with JWT, monitoring uses Prometheus, and everything runs in Docker.</p>
-        <p><b class="wit">What I tested</b>I owned end-to-end QA: the test strategy and a 1,000+ case master suite. I built a 365-case API suite in Postman/Newman and REST Assured, and a Playwright harness that runs 740+ UI cases. I also checked survey logic and report calculations, ran a 200-session response simulation, tested SSO and roles, and verified a 132-finding security audit that ended in an evidence-based go / no-go decision.</p>
-        <div class="tags"><span class="tag">Java 25</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Chakra UI</span><span class="tag">MySQL</span><span class="tag">ScyllaDB</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">MinIO</span><span class="tag">Microsoft SSO</span><span class="tag">JWT</span><span class="tag">Docker</span><span class="tag">nginx</span><span class="tag">Prometheus</span></div>
+        <div class="pmeta"><span>1,000+ test cases</span><span>118 defects filed</span><span>132 audit findings verified</span><span>Release go / no-go owner</span></div>
+        <p><b class="wit">Architecture</b>A React + TypeScript web app on Spring Boot (Java) services, with SQL and NoSQL data stores, caching and a message queue. Sign-in is through Microsoft SSO, and the services run in Docker containers.</p>
+        <p><b class="wit">What I tested</b>I owned end-to-end QA: the test strategy, a 1,000+ case master suite, API and UI automation, survey-logic and report-calculation checks, and SSO and role testing. I verified a 132-finding pre-deployment security audit in code, filed the issues as actionable tickets with steps, expected and actual results, and made the evidence-based go / no-go call for the release.</p>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">MySQL</span><span class="tag">NoSQL</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Microsoft SSO</span></div>
       </article>
       <article class="proj rv">
         <div class="type">Fintech · Workflow automation</div>
         <h3>bKash AMS</h3>
-        <div class="pctx">An Approval Management System with a no-code workflow builder, for bKash · PM & QA Lead at Exabyting</div>
-        <div class="pmeta"><span>148-feature scope</span><span>No-code flow builder</span><span>In development</span></div>
-        <p><b class="wit">Architecture</b>A React 19 + TypeScript web app with a drag-and-drop flow builder (React Flow), and a Spring Boot (Java 25) backend. MySQL and Cassandra hold the data, with Redis, RabbitMQ and MinIO for caching, messaging and files. Sign-in uses Microsoft Entra ID SSO, and everything runs in Docker.</p>
-        <p><b class="wit">What I tested</b>Requirement and gap analysis across the 148-feature scope, written up as Jira epics and stories. Testing of approval routing in the flow builder (conditions, parallel steps, SLAs and delegation), role-based access and Microsoft SSO login, plus a code-level security review of the development build.</p>
-        <div class="tags"><span class="tag">Java 25</span><span class="tag">Spring Boot</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Tailwind</span><span class="tag">shadcn/ui</span><span class="tag">React Flow</span><span class="tag">TanStack Query</span><span class="tag">MySQL</span><span class="tag">Cassandra</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">MinIO</span><span class="tag">Microsoft SSO</span><span class="tag">Docker</span></div>
+        <div class="pctx">An approval management system with a no-code workflow builder, for bKash · PM & QA Lead at Exabyting</div>
+        <div class="pmeta"><span>148-feature scope</span><span>14 modules</span><span>No-code flow builder</span><span>Phased roadmap</span></div>
+        <p><b class="wit">Architecture</b>A React + TypeScript web app with a drag-and-drop workflow builder, on Spring Boot (Java) services with SQL and NoSQL data stores, caching and a message queue. Sign-in is through Microsoft SSO, and the services run in Docker containers.</p>
+        <p><b class="wit">What I did</b>As PM and QA lead, I did the requirements and gap analysis across a 148-feature, 14-module scope, built the Jira backlog as epics and stories, and planned a phased roadmap. On the QA side, I tested approval routing in the flow builder (conditions, parallel steps, SLAs and delegation), role-based access and SSO sign-in, and reviewed the code for security.</p>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">React Flow</span><span class="tag">MySQL</span><span class="tag">NoSQL</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Microsoft SSO</span></div>
       </article>
       <article class="proj rv">
         <div class="type">Mobility · Ride-hailing</div>
@@ -412,19 +412,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
   <div class="wrap">
     <div class="kicker">// selected work</div>
     <h2>Case studies</h2>
-    <p class="sub">Recent work at enterprise and fintech scale. Some internal details are left out under NDA; the numbers are real.</p>
+    <p class="sub">The automation, data validation and AI tooling behind the products above. Some internal details are left out under NDA; the numbers are real.</p>
     <div class="grid">
-      <article class="proj wide rv">
-        <div class="type">Fintech · Release readiness</div>
-        <h3>bKash Survey: survey & analytics platform</h3>
-        <p>Owned end-to-end QA for a bilingual (Bangla/English) survey and analytics platform: test strategy, a frontend and backend master suite, API automation, a pre-deployment security audit and the final release gate. I recommended a <b>NO-GO</b> backed by evidence. I independently verified all critical findings in code, then filed them as actionable tickets with steps, expected and actual results.</p>
-        <div class="kpis">
-          <div class="kpi"><b>1,000+</b><span>test cases in master suite</span></div>
-          <div class="kpi"><b>118</b><span>defects filed & tracked</span></div>
-          <div class="kpi"><b>132</b><span>audit findings triaged</span></div>
-        </div>
-        <div class="tags"><span class="tag">Test strategy</span><span class="tag">Security audit</span><span class="tag">Go/No-Go</span><span class="tag">Jira</span><span class="tag">Code review</span></div>
-      </article>
       <article class="proj rv">
         <div class="type">API automation</div>
         <h3>365-case API suite in Postman → Java</h3>
@@ -469,18 +458,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13px;font-fam
         </div>
         <div class="tags"><span class="tag">Data validation</span><span class="tag">SQL</span><span class="tag">Reporting</span></div>
       </article>
-      <article class="proj rv">
-        <div class="type">Product & QA lead</div>
-        <h3>bKash AMS: Approval Management System</h3>
-        <p>PM and QA lead on an enterprise approval-workflow product. I wrote the requirements analysis and a 148-feature scope, then structured the Jira backlog into epics and stories. I also produced the gap analysis and phased roadmap to turn a single-client build into a configurable platform for telco and enterprise buyers.</p>
-        <div class="kpis">
-          <div class="kpi"><b>148</b><span>features scoped</span></div>
-          <div class="kpi"><b>14</b><span>modules</span></div>
-          <div class="kpi"><b>P0–P7</b><span>phased plan</span></div>
-        </div>
-        <div class="tags"><span class="tag">Product</span><span class="tag">Jira</span><span class="tag">Workflow engine</span><span class="tag">RBAC</span></div>
-      </article>
-      <article class="proj rv">
+      <article class="proj wide rv">
         <div class="type">AI-assisted QA</div>
         <h3>AI-assisted QA pipeline</h3>
         <p>Runs QA with LLM agents (Claude Code) inside a human-in-the-loop flow: requirements pulled from Jira, gap analysis, positive, negative, edge and ambiguous test cases, static code checks against those cases, and bugs filed back into Jira in a consistent house style.</p>
